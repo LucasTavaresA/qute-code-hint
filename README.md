@@ -36,7 +36,7 @@ c.hints.selectors["code"] = [
 ...
 ```
 
-4. Optionally install the python [pyperclip](https://github.com/asweigart/pyperclip) module for better multiline copying:
+4. Install the python [pyperclip](https://github.com/asweigart/pyperclip) module:
 
 ```bash
 pip3 install pyperclip --user
@@ -51,4 +51,4 @@ pip3 install pyclip
 ```
 
 ### Multiline Copying
-Without pyperclip/pyclip the default behaviour for code snippets spanning multiple lines is to join them all on one line, with semicolons separating the previously seperate lines.
+Line breaks are kept. Without pyperclip or pyclip nothing is copied and an error message is shown.
